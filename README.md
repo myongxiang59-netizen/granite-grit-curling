@@ -1,5 +1,9 @@
 # Granite & Grit — Curling
 
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/myongxiang59-netizen/granite-grit-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/myongxiang59-netizen/granite-grit-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+
 A complete top-down curling game for make.fun's "Make the best curling game"
 bounty ($100, 50 paid places, free entry, closes 2027-01-04 21:25 UTC).
 
